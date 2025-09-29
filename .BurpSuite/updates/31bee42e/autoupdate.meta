@@ -1,0 +1,8 @@
+{
+    "version": "2022.12.5-18071",
+    "filename": "burpsuite_community_macos_arm64_v2022_12_5.dmg",
+    "file_size": "231334660",
+    "release_notes_url": "https://portswigger.net/burp/releases/professional-community-2022-12-5",
+    "description": "Bug fix for Burp's diagnostics",
+    "scheduled_count": "0"
+}

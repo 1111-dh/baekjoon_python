@@ -1,0 +1,8 @@
+<values>
+<value name="VS.TelemetryApi.ChannelsDisposeLatency"
+type="int">58</value>
+<value name="VS.TelemetryApi.TotalDisposeLatency"
+type="int">80</value>
+<value name="VS.TelemetryApi.DroppedEventsDuringDisposing"
+type="int">0</value>
+</values>

@@ -1,0 +1,159 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.15.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/ghjnm1289/Library/Caches/typescript/5.8/.npmrc
+5 silly config load:file:/Users/ghjnm1289/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @types/buffer-from@ts5.8 @types/duplexer2@ts5.8 @types/readable-stream@ts5.8 @types/through2@ts5.8 @types/xtend@ts5.8
+8 verbose argv "install" "--ignore-scripts" "@types/buffer-from@ts5.8" "@types/duplexer2@ts5.8" "@types/readable-stream@ts5.8" "@types/through2@ts5.8" "@types/xtend@ts5.8" "--save-dev" "--user-agent" "typesInstaller/5.8.2"
+9 verbose logfile logs-max:10 dir:/Users/ghjnm1289/.npm/_logs/2025-05-10T08_09_29_314Z-
+10 verbose logfile /Users/ghjnm1289/.npm/_logs/2025-05-10T08_09_29_314Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbuffer-from cache-miss
+15 silly packumentCache corgi:https://registry.npmjs.org/@types%2fduplexer2 cache-miss
+16 silly packumentCache corgi:https://registry.npmjs.org/@types%2freadable-stream cache-miss
+17 silly packumentCache corgi:https://registry.npmjs.org/@types%2fthrough2 cache-miss
+18 silly packumentCache corgi:https://registry.npmjs.org/@types%2fxtend cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/@types%2freadable-stream 227ms (cache miss)
+20 silly packumentCache corgi:https://registry.npmjs.org/@types%2freadable-stream set size:undefined disposed:false
+21 http fetch GET 200 https://registry.npmjs.org/@types%2fbuffer-from 1487ms (cache miss)
+22 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbuffer-from set size:undefined disposed:false
+23 http fetch GET 200 https://registry.npmjs.org/@types%2fxtend 1487ms (cache miss)
+24 silly packumentCache corgi:https://registry.npmjs.org/@types%2fxtend set size:undefined disposed:false
+25 http fetch GET 200 https://registry.npmjs.org/@types%2fduplexer2 1488ms (cache miss)
+26 silly packumentCache corgi:https://registry.npmjs.org/@types%2fduplexer2 set size:undefined disposed:false
+27 http fetch GET 200 https://registry.npmjs.org/@types%2fthrough2 1491ms (cache miss)
+28 silly packumentCache corgi:https://registry.npmjs.org/@types%2fthrough2 set size:undefined disposed:false
+29 silly idealTree buildDeps
+30 silly fetch manifest @types/readable-stream@4.0.18
+31 silly packumentCache full:https://registry.npmjs.org/@types%2freadable-stream cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@types%2freadable-stream 154ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@types%2freadable-stream set size:undefined disposed:false
+34 silly fetch manifest @types/buffer-from@1.1.3
+35 silly packumentCache full:https://registry.npmjs.org/@types%2fbuffer-from cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@types%2fbuffer-from 1036ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@types%2fbuffer-from set size:undefined disposed:false
+38 silly fetch manifest @types/xtend@4.0.6
+39 silly packumentCache full:https://registry.npmjs.org/@types%2fxtend cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/@types%2fxtend 1041ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/@types%2fxtend set size:undefined disposed:false
+42 silly fetch manifest @types/duplexer2@0.1.6
+43 silly packumentCache full:https://registry.npmjs.org/@types%2fduplexer2 cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@types%2fduplexer2 994ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@types%2fduplexer2 set size:undefined disposed:false
+46 silly fetch manifest @types/through2@2.0.41
+47 silly packumentCache full:https://registry.npmjs.org/@types%2fthrough2 cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@types%2fthrough2 1031ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@types%2fthrough2 set size:undefined disposed:false
+50 silly placeDep ROOT @types/buffer-from@1.1.3 OK for:  want: 1.1.3
+51 silly placeDep ROOT @types/duplexer2@0.1.6 OK for:  want: 0.1.6
+52 silly placeDep ROOT @types/readable-stream@4.0.18 OK for:  want: 4.0.18
+53 silly placeDep ROOT @types/through2@2.0.41 OK for:  want: 2.0.41
+54 silly placeDep ROOT @types/xtend@4.0.6 OK for:  want: 4.0.6
+55 silly fetch manifest safe-buffer@~5.1.1
+56 silly packumentCache full:https://registry.npmjs.org/safe-buffer cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/safe-buffer 55ms (cache updated)
+58 silly packumentCache full:https://registry.npmjs.org/safe-buffer set size:undefined disposed:false
+59 silly placeDep ROOT safe-buffer@5.1.2 OK for: @types/readable-stream@4.0.18 want: ~5.1.1
+60 silly reify moves {}
+61 silly audit bulk request {
+61 silly audit   '@ljharb/through': [ '2.3.14' ],
+61 silly audit   '@types/browserify': [ '12.0.40' ],
+61 silly audit   '@types/chai': [ '5.2.2' ],
+61 silly audit   '@types/deep-eql': [ '4.0.2' ],
+61 silly audit   '@types/eslint': [ '8.56.12' ],
+61 silly audit   '@types/estree': [ '1.0.7' ],
+61 silly audit   '@types/graceful-fs': [ '4.1.9' ],
+61 silly audit   '@types/insert-module-globals': [ '7.0.5' ],
+61 silly audit   '@types/istanbul': [ '0.4.34' ],
+61 silly audit   '@types/json-schema': [ '7.0.15' ],
+61 silly audit   '@types/jsonfile': [ '6.1.4' ],
+61 silly audit   '@types/karma': [ '6.3.9' ],
+61 silly audit   '@types/karma-chai': [ '0.1.7' ],
+61 silly audit   '@types/karma-mocha': [ '1.3.4' ],
+61 silly audit   '@types/mocha': [ '10.0.10' ],
+61 silly audit   '@types/ms': [ '2.1.0' ],
+61 silly audit   '@types/node': [ '22.15.17' ],
+61 silly audit   '@types/react': [ '19.1.3' ],
+61 silly audit   '@types/react-dom': [ '19.1.3' ],
+61 silly audit   '@types/scheduler': [ '0.26.0' ],
+61 silly audit   '@types/sinon': [ '17.0.4' ],
+61 silly audit   '@types/sinon-chai': [ '4.0.0' ],
+61 silly audit   '@types/sinonjs__fake-timers': [ '8.1.5' ],
+61 silly audit   '@types/tape': [ '5.8.1' ],
+61 silly audit   '@types/universalify': [ '1.0.3' ],
+61 silly audit   '@types/xo': [ '0.39.9' ],
+61 silly audit   'call-bind': [ '1.0.8' ],
+61 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+61 silly audit   csstype: [ '3.1.3' ],
+61 silly audit   'date-format': [ '4.0.14' ],
+61 silly audit   debug: [ '4.4.0' ],
+61 silly audit   'define-data-property': [ '1.1.4' ],
+61 silly audit   'dunder-proto': [ '1.0.1' ],
+61 silly audit   'es-define-property': [ '1.0.1' ],
+61 silly audit   'es-errors': [ '1.3.0' ],
+61 silly audit   'es-object-atoms': [ '1.1.1' ],
+61 silly audit   flatted: [ '3.3.3' ],
+61 silly audit   'fs-extra': [ '8.1.0' ],
+61 silly audit   'function-bind': [ '1.1.2' ],
+61 silly audit   'functions-have-names': [ '1.2.3' ],
+61 silly audit   'get-intrinsic': [ '1.3.0' ],
+61 silly audit   'get-proto': [ '1.0.1' ],
+61 silly audit   gopd: [ '1.2.0' ],
+61 silly audit   'graceful-fs': [ '4.2.11' ],
+61 silly audit   'has-property-descriptors': [ '1.0.2' ],
+61 silly audit   'has-symbols': [ '1.1.0' ],
+61 silly audit   hasown: [ '2.0.2' ],
+61 silly audit   isarray: [ '2.0.5' ],
+61 silly audit   jsonfile: [ '4.0.0' ],
+61 silly audit   log4js: [ '6.9.1' ],
+61 silly audit   'math-intrinsics': [ '1.1.0' ],
+61 silly audit   'mock-property': [ '1.1.0' ],
+61 silly audit   ms: [ '2.1.3' ],
+61 silly audit   'object-inspect': [ '1.13.4' ],
+61 silly audit   rfdc: [ '1.4.1' ],
+61 silly audit   'set-function-length': [ '1.2.2' ],
+61 silly audit   streamroller: [ '3.1.5' ],
+61 silly audit   'types-registry': [ '0.1.719' ],
+61 silly audit   'undici-types': [ '6.21.0' ],
+61 silly audit   universalify: [ '0.1.2' ],
+61 silly audit   '@types/buffer-from': [ '1.1.3' ],
+61 silly audit   '@types/duplexer2': [ '0.1.6' ],
+61 silly audit   '@types/readable-stream': [ '4.0.18' ],
+61 silly audit   '@types/through2': [ '2.0.41' ],
+61 silly audit   '@types/xtend': [ '4.0.6' ],
+61 silly audit   'safe-buffer': [ '5.1.2' ]
+61 silly audit }
+62 http cache safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 0ms (cache hit)
+63 http cache @types/xtend@https://registry.npmjs.org/@types/xtend/-/xtend-4.0.6.tgz 0ms (cache hit)
+64 http cache @types/through2@https://registry.npmjs.org/@types/through2/-/through2-2.0.41.tgz 0ms (cache hit)
+65 http cache @types/readable-stream@https://registry.npmjs.org/@types/readable-stream/-/readable-stream-4.0.18.tgz 0ms (cache hit)
+66 http cache @types/duplexer2@https://registry.npmjs.org/@types/duplexer2/-/duplexer2-0.1.6.tgz 0ms (cache hit)
+67 http cache @types/buffer-from@https://registry.npmjs.org/@types/buffer-from/-/buffer-from-1.1.3.tgz 0ms (cache hit)
+68 silly tarball no local data for @types/xtend@https://registry.npmjs.org/@types/xtend/-/xtend-4.0.6.tgz. Extracting by manifest.
+69 silly tarball no local data for @types/through2@https://registry.npmjs.org/@types/through2/-/through2-2.0.41.tgz. Extracting by manifest.
+70 silly tarball no local data for @types/readable-stream@https://registry.npmjs.org/@types/readable-stream/-/readable-stream-4.0.18.tgz. Extracting by manifest.
+71 silly tarball no local data for @types/duplexer2@https://registry.npmjs.org/@types/duplexer2/-/duplexer2-0.1.6.tgz. Extracting by manifest.
+72 silly tarball no local data for @types/buffer-from@https://registry.npmjs.org/@types/buffer-from/-/buffer-from-1.1.3.tgz. Extracting by manifest.
+73 http fetch GET 200 https://registry.npmjs.org/@types/readable-stream/-/readable-stream-4.0.18.tgz 141ms (cache miss)
+74 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 229ms
+75 silly audit report {}
+76 http fetch GET 200 https://registry.npmjs.org/@types/xtend/-/xtend-4.0.6.tgz 578ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/@types/through2/-/through2-2.0.41.tgz 579ms (cache miss)
+78 http fetch GET 200 https://registry.npmjs.org/@types/duplexer2/-/duplexer2-0.1.6.tgz 582ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/@types/buffer-from/-/buffer-from-1.1.3.tgz 643ms (cache miss)
+80 silly ADD node_modules/safe-buffer
+81 silly ADD node_modules/@types/xtend
+82 silly ADD node_modules/@types/through2
+83 silly ADD node_modules/@types/readable-stream
+84 silly ADD node_modules/@types/duplexer2
+85 silly ADD node_modules/@types/buffer-from
+86 verbose cwd /Users/ghjnm1289/Library/Caches/typescript/5.8
+87 verbose os Darwin 24.4.0
+88 verbose node v22.15.0
+89 verbose npm  v10.9.2
+90 verbose exit 0
+91 info ok

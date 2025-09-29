@@ -1,0 +1,272 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.15.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/ghjnm1289/Library/Caches/typescript/5.8/.npmrc
+5 silly config load:file:/Users/ghjnm1289/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @types/babel-core@ts5.8 @types/standard-version@ts5.8
+8 verbose argv "install" "--ignore-scripts" "@types/babel-core@ts5.8" "@types/standard-version@ts5.8" "--save-dev" "--user-agent" "typesInstaller/5.8.2"
+9 verbose logfile logs-max:10 dir:/Users/ghjnm1289/.npm/_logs/2025-05-10T08_10_07_361Z-
+10 verbose logfile /Users/ghjnm1289/.npm/_logs/2025-05-10T08_10_07_361Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbabel-core cache-miss
+15 silly packumentCache corgi:https://registry.npmjs.org/@types%2fstandard-version cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-core 1189ms (cache miss)
+17 silly packumentCache corgi:https://registry.npmjs.org/@types%2fbabel-core set size:undefined disposed:false
+18 http fetch GET 200 https://registry.npmjs.org/@types%2fstandard-version 1267ms (cache miss)
+19 silly packumentCache corgi:https://registry.npmjs.org/@types%2fstandard-version set size:undefined disposed:false
+20 silly idealTree buildDeps
+21 silly fetch manifest @types/babel-core@6.25.10
+22 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-core cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-core 1101ms (cache miss)
+24 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-core set size:undefined disposed:false
+25 silly fetch manifest @types/standard-version@7.1.3
+26 silly packumentCache full:https://registry.npmjs.org/@types%2fstandard-version cache-miss
+27 http fetch GET 200 https://registry.npmjs.org/@types%2fstandard-version 1065ms (cache miss)
+28 silly packumentCache full:https://registry.npmjs.org/@types%2fstandard-version set size:undefined disposed:false
+29 silly placeDep ROOT @types/babel-core@6.25.10 OK for:  want: 6.25.10
+30 silly placeDep ROOT @types/standard-version@7.1.3 OK for:  want: 7.1.3
+31 silly fetch manifest @types/babylon@*
+32 silly packumentCache full:https://registry.npmjs.org/@types%2fbabylon cache-miss
+33 silly fetch manifest @types/babel-types@*
+34 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-types cache-miss
+35 silly fetch manifest @types/babel-template@*
+36 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-template cache-miss
+37 silly fetch manifest @types/babel-traverse@*
+38 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-traverse cache-miss
+39 silly fetch manifest @types/babel-generator@*
+40 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-generator cache-miss
+41 silly fetch manifest @types/conventional-changelog-config-spec@*
+42 silly packumentCache full:https://registry.npmjs.org/@types%2fconventional-changelog-config-spec cache-miss
+43 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-types 991ms (cache miss)
+44 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-types set size:undefined disposed:false
+45 http fetch GET 200 https://registry.npmjs.org/@types%2fbabylon 1026ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/@types%2fbabylon set size:undefined disposed:false
+47 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-traverse 1069ms (cache miss)
+48 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-traverse set size:undefined disposed:false
+49 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-generator 1137ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-generator set size:undefined disposed:false
+51 http fetch GET 200 https://registry.npmjs.org/@types%2fconventional-changelog-config-spec 1137ms (cache miss)
+52 silly packumentCache full:https://registry.npmjs.org/@types%2fconventional-changelog-config-spec set size:undefined disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel-template 1174ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel-template set size:undefined disposed:false
+55 silly placeDep ROOT @types/babel-generator@6.25.8 OK for: @types/babel-core@6.25.10 want: *
+56 silly placeDep ROOT @types/babel-template@6.25.5 OK for: @types/babel-core@6.25.10 want: *
+57 silly placeDep ROOT @types/babel-traverse@6.25.10 OK for: @types/babel-core@6.25.10 want: *
+58 silly placeDep ROOT @types/babel-types@7.0.16 OK for: @types/babel-core@6.25.10 want: *
+59 silly placeDep ROOT @types/babylon@6.16.9 OK for: @types/babel-core@6.25.10 want: *
+60 silly placeDep ROOT @types/conventional-changelog-config-spec@2.1.5 OK for: @types/standard-version@7.1.3 want: *
+61 silly reify moves {}
+62 silly audit bulk request {
+62 silly audit   '@babel/code-frame': [ '7.27.1' ],
+62 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+62 silly audit   '@babel/helper-validator-identifier': [ '7.27.1' ],
+62 silly audit   '@babel/parser': [ '7.27.2' ],
+62 silly audit   '@babel/types': [ '7.27.1' ],
+62 silly audit   '@jest/expect-utils': [ '29.7.0' ],
+62 silly audit   '@jest/schemas': [ '29.6.3' ],
+62 silly audit   '@jest/types': [ '29.6.3' ],
+62 silly audit   '@ljharb/through': [ '2.3.14' ],
+62 silly audit   '@sinclair/typebox': [ '0.27.8' ],
+62 silly audit   '@types/assert': [ '1.5.11' ],
+62 silly audit   '@types/babel__core': [ '7.20.5' ],
+62 silly audit   '@types/babel__generator': [ '7.27.0' ],
+62 silly audit   '@types/babel__preset-env': [ '7.10.0' ],
+62 silly audit   '@types/babel__template': [ '7.4.4' ],
+62 silly audit   '@types/babel__traverse': [ '7.20.7' ],
+62 silly audit   '@types/balanced-match': [ '3.0.2' ],
+62 silly audit   '@types/benchmark': [ '2.1.5' ],
+62 silly audit   '@types/brace-expansion': [ '1.1.2' ],
+62 silly audit   '@types/browserify': [ '12.0.40' ],
+62 silly audit   '@types/buffer-from': [ '1.1.3' ],
+62 silly audit   '@types/caseless': [ '0.12.5' ],
+62 silly audit   '@types/chai': [ '5.2.2' ],
+62 silly audit   '@types/color-convert': [ '2.0.4' ],
+62 silly audit   '@types/color-name': [ '1.1.5', '2.0.0' ],
+62 silly audit   '@types/concat-map': [ '0.0.3' ],
+62 silly audit   '@types/core-util-is': [ '1.0.1' ],
+62 silly audit   '@types/cross-spawn': [ '6.0.6' ],
+62 silly audit   '@types/debug': [ '4.1.12' ],
+62 silly audit   '@types/deep-eql': [ '4.0.2' ],
+62 silly audit   '@types/duplexer2': [ '0.1.6' ],
+62 silly audit   '@types/envinfo': [ '7.8.4' ],
+62 silly audit   '@types/eslint': [ '8.56.12' ],
+62 silly audit   '@types/estree': [ '1.0.7' ],
+62 silly audit   '@types/expect.js': [ '0.3.32' ],
+62 silly audit   '@types/fs-extra': [ '11.0.4' ],
+62 silly audit   '@types/graceful-fs': [ '4.1.9' ],
+62 silly audit   '@types/inflight': [ '1.0.1' ],
+62 silly audit   '@types/inherits': [ '2.0.0' ],
+62 silly audit   '@types/insert-module-globals': [ '7.0.5' ],
+62 silly audit   '@types/isarray': [ '2.0.3' ],
+62 silly audit   '@types/isexe': [ '2.0.4' ],
+62 silly audit   '@types/istanbul': [ '0.4.34' ],
+62 silly audit   '@types/istanbul-lib-coverage': [ '2.0.6' ],
+62 silly audit   '@types/istanbul-lib-report': [ '3.0.3' ],
+62 silly audit   '@types/istanbul-reports': [ '3.0.4' ],
+62 silly audit   '@types/jest': [ '29.5.14' ],
+62 silly audit   '@types/json-schema': [ '7.0.15' ],
+62 silly audit   '@types/jsonfile': [ '6.1.4' ],
+62 silly audit   '@types/karma': [ '6.3.9' ],
+62 silly audit   '@types/karma-chai': [ '0.1.7' ],
+62 silly audit   '@types/karma-mocha': [ '1.3.4' ],
+62 silly audit   '@types/lint-staged': [ '13.3.0' ],
+62 silly audit   '@types/lolex': [ '5.1.6' ],
+62 silly audit   '@types/minimist': [ '1.2.5' ],
+62 silly audit   '@types/mocha': [ '10.0.10' ],
+62 silly audit   '@types/ms': [ '2.1.0' ],
+62 silly audit   '@types/node': [ '22.15.17' ],
+62 silly audit   '@types/once': [ '1.4.5' ],
+62 silly audit   '@types/path-is-absolute': [ '1.0.2' ],
+62 silly audit   '@types/prompts': [ '2.4.9' ],
+62 silly audit   '@types/react': [ '19.1.3' ],
+62 silly audit   '@types/react-dom': [ '19.1.3' ],
+62 silly audit   '@types/readable-stream': [ '4.0.18' ],
+62 silly audit   '@types/request': [ '2.48.12' ],
+62 silly audit   '@types/scheduler': [ '0.26.0' ],
+62 silly audit   '@types/semver': [ '7.7.0' ],
+62 silly audit   '@types/shebang-command': [ '1.2.2' ],
+62 silly audit   '@types/sinon': [ '17.0.4' ],
+62 silly audit   '@types/sinon-chai': [ '4.0.0' ],
+62 silly audit   '@types/sinonjs__fake-timers': [ '8.1.5' ],
+62 silly audit   '@types/stack-utils': [ '2.0.3' ],
+62 silly audit   '@types/tape': [ '5.8.1' ],
+62 silly audit   '@types/tar': [ '6.1.13' ],
+62 silly audit   '@types/through2': [ '2.0.41' ],
+62 silly audit   '@types/tmp': [ '0.2.6' ],
+62 silly audit   '@types/tough-cookie': [ '4.0.5' ],
+62 silly audit   '@types/universalify': [ '1.0.3' ],
+62 silly audit   '@types/util-deprecate': [ '1.0.4' ],
+62 silly audit   '@types/validate-npm-package-name': [ '4.0.2' ],
+62 silly audit   '@types/which': [ '3.0.4' ],
+62 silly audit   '@types/xo': [ '0.39.9' ],
+62 silly audit   '@types/xtend': [ '4.0.6' ],
+62 silly audit   '@types/yargs': [ '17.0.33' ],
+62 silly audit   '@types/yargs-parser': [ '21.0.3' ],
+62 silly audit   'ansi-styles': [ '4.3.0', '5.2.0' ],
+62 silly audit   asynckit: [ '0.4.0' ],
+62 silly audit   'base64-js': [ '1.5.1' ],
+62 silly audit   braces: [ '3.0.3' ],
+62 silly audit   buffer: [ '6.0.3' ],
+62 silly audit   'call-bind': [ '1.0.8' ],
+62 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+62 silly audit   chalk: [ '4.1.2' ],
+62 silly audit   'ci-info': [ '3.9.0' ],
+62 silly audit   'color-convert': [ '2.0.1' ],
+62 silly audit   'color-name': [ '1.1.4' ],
+62 silly audit   'combined-stream': [ '1.0.8' ],
+62 silly audit   csstype: [ '3.1.3' ],
+62 silly audit   'date-format': [ '4.0.14' ],
+62 silly audit   debug: [ '4.4.0' ],
+62 silly audit   'define-data-property': [ '1.1.4' ],
+62 silly audit   'delayed-stream': [ '1.0.0' ],
+62 silly audit   'diff-sequences': [ '29.6.3' ],
+62 silly audit   'dunder-proto': [ '1.0.1' ],
+62 silly audit   'es-define-property': [ '1.0.1' ],
+62 silly audit   'es-errors': [ '1.3.0' ],
+62 silly audit   'es-object-atoms': [ '1.1.1' ],
+62 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+62 silly audit   'escape-string-regexp': [ '2.0.0' ],
+62 silly audit   expect: [ '29.7.0' ],
+62 silly audit   'fill-range': [ '7.1.1' ],
+62 silly audit   flatted: [ '3.3.3' ],
+62 silly audit   'form-data': [ '2.5.3' ],
+62 silly audit   'safe-buffer': [ '5.2.1', '5.1.2' ],
+62 silly audit   'fs-extra': [ '8.1.0' ],
+62 silly audit   'function-bind': [ '1.1.2' ],
+62 silly audit   'functions-have-names': [ '1.2.3' ],
+62 silly audit   'get-intrinsic': [ '1.3.0' ],
+62 silly audit   'get-proto': [ '1.0.1' ],
+62 silly audit   gopd: [ '1.2.0' ],
+62 silly audit   'graceful-fs': [ '4.2.11' ],
+62 silly audit   'has-flag': [ '4.0.0' ],
+62 silly audit   'has-property-descriptors': [ '1.0.2' ],
+62 silly audit   'has-symbols': [ '1.1.0' ],
+62 silly audit   'has-tostringtag': [ '1.0.2' ],
+62 silly audit   hasown: [ '2.0.2' ],
+62 silly audit   ieee754: [ '1.2.1' ],
+62 silly audit   'is-number': [ '7.0.0' ],
+62 silly audit   isarray: [ '2.0.5' ],
+62 silly audit   'jest-diff': [ '29.7.0' ],
+62 silly audit   'jest-get-type': [ '29.6.3' ],
+62 silly audit   'jest-matcher-utils': [ '29.7.0' ],
+62 silly audit   'jest-message-util': [ '29.7.0' ],
+62 silly audit   'jest-util': [ '29.7.0' ],
+62 silly audit   'js-tokens': [ '4.0.0' ],
+62 silly audit   jsonfile: [ '4.0.0' ],
+62 silly audit   kleur: [ '3.0.3' ],
+62 silly audit   log4js: [ '6.9.1' ],
+62 silly audit   'math-intrinsics': [ '1.1.0' ],
+62 silly audit   micromatch: [ '4.0.8' ],
+62 silly audit   'mime-db': [ '1.52.0' ],
+62 silly audit   'mime-types': [ '2.1.35' ],
+62 silly audit   minipass: [ '4.2.8' ],
+62 silly audit   'mock-property': [ '1.1.0' ],
+62 silly audit   ms: [ '2.1.3' ],
+62 silly audit   'object-inspect': [ '1.13.4' ],
+62 silly audit   picocolors: [ '1.1.1' ],
+62 silly audit   picomatch: [ '2.3.1' ],
+62 silly audit   'pretty-format': [ '29.7.0' ],
+62 silly audit   'react-is': [ '18.3.1' ],
+62 silly audit   rfdc: [ '1.4.1' ],
+62 silly audit   'set-function-length': [ '1.2.2' ],
+62 silly audit   slash: [ '3.0.0' ],
+62 silly audit   'stack-utils': [ '2.0.6' ],
+62 silly audit   streamroller: [ '3.1.5' ],
+62 silly audit   'supports-color': [ '7.2.0' ],
+62 silly audit   'to-regex-range': [ '5.0.1' ],
+62 silly audit   'types-registry': [ '0.1.719' ],
+62 silly audit   'undici-types': [ '6.21.0' ],
+62 silly audit   universalify: [ '0.1.2' ],
+62 silly audit   '@types/babel-core': [ '6.25.10' ],
+62 silly audit   '@types/standard-version': [ '7.1.3' ],
+62 silly audit   '@types/babel-generator': [ '6.25.8' ],
+62 silly audit   '@types/babel-template': [ '6.25.5' ],
+62 silly audit   '@types/babel-traverse': [ '6.25.10' ],
+62 silly audit   '@types/babel-types': [ '7.0.16' ],
+62 silly audit   '@types/babylon': [ '6.16.9' ],
+62 silly audit   '@types/conventional-changelog-config-spec': [ '2.1.5' ]
+62 silly audit }
+63 http cache @types/babylon@https://registry.npmjs.org/@types/babylon/-/babylon-6.16.9.tgz 0ms (cache hit)
+64 http cache @types/conventional-changelog-config-spec@https://registry.npmjs.org/@types/conventional-changelog-config-spec/-/conventional-changelog-config-spec-2.1.5.tgz 0ms (cache hit)
+65 http cache @types/standard-version@https://registry.npmjs.org/@types/standard-version/-/standard-version-7.1.3.tgz 0ms (cache hit)
+66 http cache @types/babel-types@https://registry.npmjs.org/@types/babel-types/-/babel-types-7.0.16.tgz 0ms (cache hit)
+67 http cache @types/babel-generator@https://registry.npmjs.org/@types/babel-generator/-/babel-generator-6.25.8.tgz 0ms (cache hit)
+68 http cache @types/babel-traverse@https://registry.npmjs.org/@types/babel-traverse/-/babel-traverse-6.25.10.tgz 0ms (cache hit)
+69 silly tarball no local data for @types/babylon@https://registry.npmjs.org/@types/babylon/-/babylon-6.16.9.tgz. Extracting by manifest.
+70 http cache @types/babel-template@https://registry.npmjs.org/@types/babel-template/-/babel-template-6.25.5.tgz 0ms (cache hit)
+71 silly tarball no local data for @types/conventional-changelog-config-spec@https://registry.npmjs.org/@types/conventional-changelog-config-spec/-/conventional-changelog-config-spec-2.1.5.tgz. Extracting by manifest.
+72 silly tarball no local data for @types/standard-version@https://registry.npmjs.org/@types/standard-version/-/standard-version-7.1.3.tgz. Extracting by manifest.
+73 silly tarball no local data for @types/babel-types@https://registry.npmjs.org/@types/babel-types/-/babel-types-7.0.16.tgz. Extracting by manifest.
+74 silly tarball no local data for @types/babel-generator@https://registry.npmjs.org/@types/babel-generator/-/babel-generator-6.25.8.tgz. Extracting by manifest.
+75 silly tarball no local data for @types/babel-traverse@https://registry.npmjs.org/@types/babel-traverse/-/babel-traverse-6.25.10.tgz. Extracting by manifest.
+76 http cache @types/babel-core@https://registry.npmjs.org/@types/babel-core/-/babel-core-6.25.10.tgz 0ms (cache hit)
+77 silly tarball no local data for @types/babel-template@https://registry.npmjs.org/@types/babel-template/-/babel-template-6.25.5.tgz. Extracting by manifest.
+78 silly tarball no local data for @types/babel-core@https://registry.npmjs.org/@types/babel-core/-/babel-core-6.25.10.tgz. Extracting by manifest.
+79 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 213ms
+80 silly audit report {}
+81 http fetch GET 200 https://registry.npmjs.org/@types/babel-template/-/babel-template-6.25.5.tgz 232ms (cache miss)
+82 http fetch GET 200 https://registry.npmjs.org/@types/babel-generator/-/babel-generator-6.25.8.tgz 627ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/@types/standard-version/-/standard-version-7.1.3.tgz 628ms (cache miss)
+84 http fetch GET 200 https://registry.npmjs.org/@types/babylon/-/babylon-6.16.9.tgz 628ms (cache miss)
+85 http fetch GET 200 https://registry.npmjs.org/@types/babel-core/-/babel-core-6.25.10.tgz 626ms (cache miss)
+86 http fetch GET 200 https://registry.npmjs.org/@types/conventional-changelog-config-spec/-/conventional-changelog-config-spec-2.1.5.tgz 630ms (cache miss)
+87 http fetch GET 200 https://registry.npmjs.org/@types/babel-types/-/babel-types-7.0.16.tgz 629ms (cache miss)
+88 http fetch GET 200 https://registry.npmjs.org/@types/babel-traverse/-/babel-traverse-6.25.10.tgz 630ms (cache miss)
+89 silly ADD node_modules/@types/conventional-changelog-config-spec
+90 silly ADD node_modules/@types/babylon
+91 silly ADD node_modules/@types/babel-types
+92 silly ADD node_modules/@types/babel-traverse
+93 silly ADD node_modules/@types/babel-template
+94 silly ADD node_modules/@types/babel-generator
+95 silly ADD node_modules/@types/standard-version
+96 silly ADD node_modules/@types/babel-core
+97 verbose cwd /Users/ghjnm1289/Library/Caches/typescript/5.8
+98 verbose os Darwin 24.4.0
+99 verbose node v22.15.0
+100 verbose npm  v10.9.2
+101 verbose exit 0
+102 info ok
