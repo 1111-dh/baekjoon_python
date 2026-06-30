@@ -1,5 +1,6 @@
 import sys
 input=sys.stdin.readline
+sys.setrecursionlimit(10**6)
 
 def find(parent,x):
     if x!=parent[x]:
@@ -22,8 +23,7 @@ edges.sort(key=lambda x : x[2])
 
 parent=list(range(V+1))
 
-for i in range(E):
-    a,b,c=edges[i]
+for a,b,c in edges:
     if find(parent,a)!=find(parent,b):
         union(parent,a,b)
         answer+=c
